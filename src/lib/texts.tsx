@@ -85,7 +85,7 @@ export const texts = {
 			{
 				question: "Datenschutz und Umgang mit Drittanbietern",
 				answer:
-					'Parla nutzt das kommerzielle Sprachmodell "GPT-3.5-turbo" von OpenAI. Die Server, auf denen diese Dienstleistung betrieben wird, befinden sich in den Vereinigten Staaten. Im Hinblick auf den Datenschutz, insbesondere unter Berücksichtigung der europäischen Datenschutzverordnungen, raten wir davon ab, persönliche Informationen in Suchanfragen einzugeben. Es ist wichtig, sich der geografischen Lokalisierung der Server und der damit verbundenen Datenschutzbestimmungen bewusst zu sein.',
+					'Parla nutzt das Open-Weight-Sprachmodell "GLM-5.3-Flash" über den Anbieter Mistral AI.',
 			},
 		],
 	},
@@ -93,8 +93,7 @@ export const texts = {
 		imprintLinkText: "Impressum",
 		imprintLinkUrl: "https://www.technologiestiftung-berlin.de/impressum",
 		privacyLinkText: "Datenschutz",
-		privacyLinkUrl:
-			"https://www.technologiestiftung-berlin.de/datenschuthttps://www.technologiestiftung-berlin.de/datenschutzz",
+		privacyLinkUrl: "https://www.technologiestiftung-berlin.de/datenschutz",
 		projectOwnerLabel: "Ein Projekt der",
 		tSBLogoAltText: "Logo der Technologiesiftung Berlin",
 		tSBLogoLink: "https://www.technologiestiftung-berlin.de/",
